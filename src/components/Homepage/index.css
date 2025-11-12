@@ -1,0 +1,196 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.home-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ====== Background Section ====== */
+.bg-container {
+  flex: 1;
+  position: relative;
+  background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/foodmunch-banner-bg.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* ====== Hero Text ====== */
+.description {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-top: 120px;
+}
+
+.heading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.para {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #f2f2f2;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  background: linear-gradient(135deg, #ff7b00, #ffb347);
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #e76f00, #ff9800);
+  transform: scale(1.05);
+}
+
+/* ====== Bottom Info ====== */
+.bottom-info {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.subtext {
+  color: #ddd;
+  font-size: 1rem;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+  padding: 40px 20px 20px;
+  color: #f1f1f1;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-left h2 {
+  color: #ffb347;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  margin: 6px 0;
+}
+
+.footer-center h4,
+.footer-right h4 {
+  color: #ff7b00;
+  margin-bottom: 10px;
+}
+
+.footer-center ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-center ul li {
+  margin: 6px 0;
+}
+
+.footer-center ul li a {
+  text-decoration: none;
+  color: #f1f1f1;
+  transition: color 0.3s;
+}
+
+.footer-center ul li a:hover {
+  color: #ffb347;
+}
+
+.social-icons a {
+  font-size: 1.4rem;
+  margin-right: 12px;
+  text-decoration: none;
+  color: #ffb347;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+  color: #ccc;
+}
+
+.footer-bottom .love {
+  color: #ff4d4d;
+  animation: pulse 1.2s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.2);
+  }
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2.2rem;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

@@ -1,0 +1,77 @@
+.delivery-dashboard {
+  padding: 30px;
+  background: #fdfcff;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #5b21b6;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.order-table th,
+.order-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+}
+
+.order-table th {
+  background: #ede9fe;
+  color: #4c1d95;
+  font-weight: 600;
+}
+
+.order-table tr:hover {
+  background: #f8f5ff;
+  transition: 0.3s;
+}
+
+.address-col {
+  max-width: 200px;
+  word-wrap: break-word;
+}
+
+.status-badge {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+}
+
+.status-badge.placed {
+  background: #7c3aed;
+}
+
+.status-badge.preparing {
+  background: #facc15;
+  color: #222;
+}
+
+.status-badge{
+  background: #2563eb;
+}
+
+.status-badge.delivered {
+  background: #16a34a;
+}
+
+.loading-text {
+  text-align: center;
+  color: #5b21b6;
+  margin-top: 40px;
+}

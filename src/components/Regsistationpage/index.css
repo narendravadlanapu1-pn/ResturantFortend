@@ -1,0 +1,133 @@
+/* ===== Register Page Layout ===== */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Card ===== */
+.register-card {
+  display: flex;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 900px;
+  max-width: 95%;
+}
+
+/* ===== Image Section ===== */
+.register-image-section {
+  flex: 1;
+}
+
+.register-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== Form Section ===== */
+.register-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 50px;
+  background: #f9f9f9;
+}
+
+.register-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.register-form label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.register-form input {
+  margin-bottom: 18px;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.register-form input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 4px rgba(0, 119, 255, 0.4);
+}
+
+/* ===== Button ===== */
+.register-form button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+.register-form button:hover {
+  background: #005fcc;
+}
+
+/* ===== Messages ===== */
+.error {
+  color: #ff3b3b;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.success {
+  color: #00b894;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ===== Login Link ===== */
+.login-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.link {
+  color: #0077ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+    width: 95%;
+  }
+
+  .register-form {
+    padding: 25px;
+  }
+
+  .register-image {
+    height: 250px;
+  }
+}

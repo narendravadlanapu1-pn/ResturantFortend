@@ -1,0 +1,243 @@
+/* ==== Global Styles ==== */
+.cart-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f8efff, #f6f9ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.cart-page h1 {
+  color: #5a189a;
+  font-size: 2.4rem;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ==== Cart Item Section ==== */
+.cart-item {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 90%;
+  max-width: 850px;
+  transition: all 0.3s ease;
+}
+
+.cart-item:hover {
+  transform: translateY(-5px);
+}
+
+.cart-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+
+.cart-details {
+  color: #333;
+}
+
+.cart-details h2 {
+  font-size: 1.8rem;
+  color: #3a0ca3;
+}
+
+.cart-details p {
+  color: #555;
+  margin: 8px 0;
+}
+
+.cart-details label {
+  font-weight: 600;
+  display: block;
+  margin-top: 15px;
+  color: #5a189a;
+}
+
+/* ==== Quantity Input ==== */
+.cart-details input[type="number"] {
+  padding: 6px 10px;
+  border: 2px solid #d1b3ff;
+  border-radius: 8px;
+  margin-top: 6px;
+  width: 80px;
+  font-size: 1rem;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.cart-details input[type="number"]:focus {
+  border-color: #7b2cbf;
+  outline: none;
+}
+
+/* ==== Payment Options ==== */
+.payment-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 20px 0;
+  justify-content: center;
+}
+
+.payment-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 18px 14px;
+  width: 120px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.payment-card img {
+  width: 65px;
+  height: 55px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 8px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.payment-card p {
+  font-size: 0.95rem;
+  color: #3c096c;
+  font-weight: 600;
+}
+
+.payment-card:hover {
+  transform: translateY(-6px) scale(1.05);
+  border-color: #9d4edd;
+  box-shadow: 0 8px 18px rgba(157, 78, 221, 0.4);
+}
+
+.payment-card:hover img {
+  transform: scale(1.15);
+}
+
+/* Selected Payment Option */
+.payment-card.selected {
+  border-color: #7b2cbf;
+  background: rgba(155, 77, 255, 0.15);
+  box-shadow: 0 0 20px rgba(123, 44, 191, 0.4);
+  transform: translateY(-4px);
+}
+
+/* ==== Order Button ==== */
+.ordButton {
+  margin-top: 25px;
+  background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+  color: #fff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ordButton:hover {
+  background: linear-gradient(135deg, #5a189a, #7b2cbf);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(91, 24, 154, 0.3);
+}
+
+/* ==== Success Popup ==== */
+.success-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.success-popup {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  animation: popupFade 0.4s ease forwards;
+  max-width: 400px;
+}
+
+.success-popup h2 {
+  font-size: 1.5rem;
+  color: #3a0ca3;
+  margin-bottom: 10px;
+}
+
+.success-popup p {
+  color: #444;
+  font-size: 1rem;
+}
+
+.order-success-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.close-success {
+  margin-top: 18px;
+  background: #9d4edd;
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.close-success:hover {
+  background: #5a189a;
+  transform: translateY(-2px);
+}
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 768px) {
+  .cart-item {
+    padding: 20px;
+  }
+  .cart-img {
+    height: 200px;
+  }
+  .payment-card {
+    width: 100px;
+  }
+  .payment-card img {
+    width: 55px;
+    height: 45px;
+  }
+}
