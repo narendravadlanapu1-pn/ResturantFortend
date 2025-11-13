@@ -13,7 +13,7 @@ class DeliveryDashboard extends Component {
 
   fetchOrders = async () => {
     try {
-      const response = await fetch("http://localhost:5000/orders");
+      const response = await fetch(" https://resturantbackend-l9tx.onrender.com/orders");
       const data = await response.json();
       this.setState({ orders: data, loading: false });
     } catch (error) {

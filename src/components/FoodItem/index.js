@@ -34,11 +34,11 @@ class FoodItem extends Component {
     this.setState({ loading: true, errorMsg: "" });
 
     try {
-      const response = await fetch(`http://localhost:5000/menu/${id}`);
+      const response = await fetch(` https://resturantbackend-l9tx.onrender.com/menu/${id}`);
       const food = await response.json();
 
       const recResponse = await fetch(
-        `http://localhost:5000/menu/${id}/recommendations`
+        ` https://resturantbackend-l9tx.onrender.com/menu/${id}/recommendations`
       );
       const recommendations = await recResponse.json();
 

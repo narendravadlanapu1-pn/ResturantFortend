@@ -22,7 +22,7 @@ class CartPage extends Component {
   fetchFoodItem = async () => {
     const { id } = this.props.params;
     try {
-      const response = await fetch(`http://localhost:5000/menu/${id}`);
+      const response = await fetch(` https://resturantbackend-l9tx.onrender.com/menu/${id}`);
       const data = await response.json();
       this.setState({ food: data });
     } catch (error) {
@@ -34,7 +34,7 @@ class CartPage extends Component {
     const { food, quantity, selectedPayment } = this.state;
 
     try {
-      const response = await fetch("http://localhost:5000/order", {
+      const response = await fetch(" https://resturantbackend-l9tx.onrender.com/order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

@@ -11,7 +11,7 @@ class Menu extends Component {
 
   async componentDidMount() {
     try {
-      const response = await fetch("http://localhost:5000/menu");
+      const response = await fetch(" https://resturantbackend-l9tx.onrender.com/menu");
       if (!response.ok) {
         throw new Error("Failed to fetch menu data");
       }
